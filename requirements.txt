@@ -1,0 +1,14 @@
+# Librerías necesarias
+numpy<2.0
+opencv-python
+tifffile
+nd2
+aicspylibczi
+tqdm
+scikit-image
+scikit-learn
+matplotlib
+split-folders
+pandas
+seaborn
+rich
